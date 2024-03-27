@@ -5,6 +5,12 @@ The desired societal impact is for DCCMS to able to effectively and timely commu
 
 The assumption is that we can improve upon todays situation most effectively by communicating through a tailor-made mobile app.
 
+## Usage
+
+### Installing APKs (testing versions of the app)
+
+See [here](Installing-APK-for-testing).
+
 ## Users
 
 ## Roadmap
